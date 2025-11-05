@@ -1,0 +1,15 @@
+numpy
+opencv-python
+mediapipe
+tqdm
+tensorflow>=2.10
+scikit-learn
+pillow
+matplotlib
+dotenv
+groq
+gTTS
+
+# PyTorch is intentionally omitted here; install with the correct CUDA/CPU wheel from https://pytorch.org/
+# Example CPU install:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
